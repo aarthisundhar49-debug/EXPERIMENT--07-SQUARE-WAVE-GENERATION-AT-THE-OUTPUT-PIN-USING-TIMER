@@ -350,10 +350,10 @@ void assert_failed(uint8_t *file, uint32_t line)
 <img width="1312" height="890" alt="image" src="https://github.com/user-attachments/assets/86f0fff5-0e1e-4c6d-9a6f-5b27921d0bee" />
 
  
- <img width="1242" height="522" alt="Screenshot 2026-11-27 152838" src="https://github.com/user-attachments/assets/9ff67ebd-dc17-4b02-91d7-1178fc45035f" />
- <img width="1412" height="881" alt="Screenshot 2026-11-27 153347" src="https://github.com/user-attachments/assets/243c4653-fcf7-4dec-9831-e53bd6afd8a1" />
-<img width="1378" height="873" alt="Screenshot 2026-11-27 153646" src="https://github.com/user-attachments/assets/e971ace1-7e82-424b-946f-212320c1452f" />
+ <img width="877" height="477" alt="image" src="https://github.com/user-attachments/assets/d67caefa-c219-4a03-adb9-c4b437e447b7" />
+<img width="878" height="493" alt="Screenshot 2026-12-01 101256" src="https://github.com/user-attachments/assets/4c255de3-656b-4eb6-b08b-3d23a95751d1" />
 
+<img width="861" height="492" alt="Screenshot 2026-12-01 101307" src="https://github.com/user-attachments/assets/ec6d8578-8349-4f0a-9934-be6e0571f2cd" />
 
  ## CIRCUIT DIAGRAM (EXPORT THE GRAPHICS TO PDF AND ADD THE SCREEN SHOT HERE): 
  <img width="1057" height="821" alt="image" src="https://github.com/user-attachments/assets/12c6e5e4-c8a7-44b2-8eb1-a32e0bc158c4" />
@@ -386,7 +386,7 @@ Duty Cycle = (700 / 1001) × 100 = 69.93%
 Frequency = 1 / (62.5625 × 10⁻⁶) = 15,984.02 Hz
 ```
 
-## FOR PULSE AT 250
+## FOR PULSE AT 900
 ```
 TON = 900 × 0.0625 = 56.25 µs
 TOFF = (1001 − 900) × 0.0625 = 6.3125 µs
